@@ -1,0 +1,18 @@
+Variables:
+
+  Precipitation:
+    Liveneh:
+      sources:
+        prcp: Livneh_VIC4_prcp_mn_1950_2018.nc
+      analyses:
+      - Hydro
+      alternate_vars:
+      - pr
+
+    Daymet:
+      sources:
+        prcp: DaymetV4_VIC4_prcp_.*.nc
+      analyses:
+      - Hydro
+      alternate_vars:
+      - pr

@@ -1,0 +1,19 @@
+Variables:
+
+  TemperatureMax:
+    Liveneh:
+      sources:
+        tmax: Livneh_VIC4_tmax_mn_1950_2018.nc
+      analyses:
+      - Hydro
+      alternate_vars:
+      - tasmax
+
+    Daymet:
+      sources:
+        tmax: DaymetV4_VIC4_tmax_.*.nc
+      analyses:
+      - Hydro
+      alternate_vars:
+      - tasmax
+

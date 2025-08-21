@@ -1,0 +1,20 @@
+Variables:
+
+  TemperatureMin:
+    Liveneh:
+      sources:
+        tmin: Livneh_VIC4_tmin_mn_1950_2018.nc
+      analyses:
+      - Hydro
+      alternate_vars:
+      - tasmin
+
+    Daymet:
+      sources:
+        tmin: DaymetV4_VIC4_tmin_.*.nc
+      analyses:
+      - Hydro
+      alternate_vars:
+      - tasmin
+
+
